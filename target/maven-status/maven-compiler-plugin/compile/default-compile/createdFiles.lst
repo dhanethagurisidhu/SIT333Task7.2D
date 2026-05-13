@@ -1,0 +1,6 @@
+web/handler/RegistrationServlet.class
+web/handler/WelcomeServlet.class
+web/handler/LoginServlet.class
+web/service/RegistrationService.class
+web/MyServer.class
+web/service/LoginService.class
